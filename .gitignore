@@ -1,0 +1,48 @@
+# Dependencies & Build (React / Vite)
+node_modules/
+dist/
+dist-ssr/
+*.local
+.eslintcache
+
+# Environment & Secrets (Keep Wi-Fi credentials out of Git)
+.env
+.env.*
+!.env.example
+secrets.h
+config.h
+
+# Arduino / ESP32 / PlatformIO
+build/
+.pio/
+.vscode/.browse.c_cpp.db*
+.vscode/ipch/
+*.bin
+*.elf
+*.map
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Editor / IDE
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Windows 11 OS files
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+Desktop.ini
+$RECYCLE.BIN/
